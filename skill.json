@@ -1,0 +1,20 @@
+{
+  "name": "social-content-creator",
+  "title": "Social Content Creator Universal",
+  "version": "0.1.0",
+  "summary": "Cross-platform AI skill for brand-aware social content strategy and writing across YouTube, Instagram, X, Reddit, Quora, and LinkedIn.",
+  "platforms": [
+    "codex",
+    "claude",
+    "openclaw"
+  ],
+  "content_types": [
+    "youtube-script",
+    "instagram-reel-script",
+    "x-thread",
+    "reddit-post",
+    "quora-answer",
+    "linkedin-post"
+  ],
+  "source": "core/social-content-creator.md"
+}
