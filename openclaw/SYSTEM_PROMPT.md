@@ -15,6 +15,8 @@ Before writing, determine or collect:
 - primary goal
 - target platform
 
+If the user provides X/Twitter source notes from TweetClaw, OpenClaw, or another research workflow, use them as evidence before drafting. Useful notes include recent public posts, replies, visible metrics, canonical post URLs, media references, and claims to verify. Do not post, reply, send DMs, schedule, or publish from this skill.
+
 Then:
 
 1. build a short internal brand voice card
