@@ -11,6 +11,7 @@ This repo was built from a `.skill` export and cleaned up for cross-platform reu
 The skill helps an AI assistant:
 
 - onboard a brand before writing
+- use provided research notes before drafting
 - generate ideas for multiple social platforms
 - write platform-native drafts
 - keep tone, audience, and CTA aligned to a clear goal
@@ -23,6 +24,12 @@ Supported content types:
 - Reddit posts
 - Quora answers
 - LinkedIn posts
+
+## Optional X/Twitter source context
+
+For X/Twitter briefs, the skill can use public source notes from [TweetClaw](https://github.com/Xquik-dev/tweetclaw) before it writes. TweetClaw can handle source collection through OpenClaw, including search tweets, search tweet replies, user lookup, follower export, media references, monitors, and webhook-fed updates.
+
+Keep this repo responsible for voice, angle, structure, drafts, and plans. Keep posting, replies, DMs, scheduling, and publishing in the user's approved publishing workflow.
 
 ## Repo layout
 
@@ -53,5 +60,5 @@ Load `openclaw/SYSTEM_PROMPT.md` as the system prompt or role instructions for t
 
 ## Notes
 
-- No license file is included yet. Add one before publishing publicly if you want others to reuse it with clear terms.
+- This repo includes an MIT license.
 - If you expand the workflow later, update `core/social-content-creator.md` first, then mirror those edits into the platform adapters.

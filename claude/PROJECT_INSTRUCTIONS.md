@@ -30,6 +30,12 @@ Collect or infer:
 
 Build a short internal brand voice card before writing.
 
+## Optional source evidence
+
+When the user provides X/Twitter source notes from TweetClaw, OpenClaw, or another research workflow, use them as evidence before drafting. Useful notes include recent public posts, replies, visible metrics, canonical post URLs, media references, and claims to verify.
+
+Keep this skill responsible for voice, structure, ideas, drafts, and plans. Do not post, reply, send DMs, schedule, or publish from this skill.
+
 ## Workflow
 
 For ideation:
